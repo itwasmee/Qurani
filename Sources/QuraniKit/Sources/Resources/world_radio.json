@@ -3,7 +3,7 @@
   {"id":"bd_radio_quraan","name":"Radio Quraan","region":"Bangladesh","kind":"icecast","url":"http://66.45.232.131:9994/stream","reciter":null,"hasVideo":false},
   {"id":"in_peace_quran","name":"Peace Radio Qur'an","region":"India","kind":"icecast","url":"http://stream.peaceradio.com:8000/quran/high","reciter":null,"hasVideo":false},
   {"id":"sd_quran_digital","name":"Sudan Holy Quran Radio","region":"Sudan","kind":"icecast","url":"https://stream.zeno.fm/mkkgqcchnfltv","reciter":null,"hasVideo":false},
-  {"id":"dz_radio_coran","name":"Radio Algérie Coran","region":"Algeria","kind":"icecast","url":"https://radiocoran.ice.infomaniak.ch/coran.mp3","reciter":null,"hasVideo":false},
+  {"id":"dz_radio_coran","name":"Radio Algérie Coran","region":"Algeria","kind":"icecast","url":"https://webradio1.tda.dz:8001/Coran_64K.mp3","reciter":null,"hasVideo":false},
   {"id":"tn_radio_quran","name":"Radio Quran 97.7","region":"Tunisia","kind":"icecast","url":"https://live.radioquran.tn/live","reciter":null,"hasVideo":false},
   {"id":"tn_zitouna","name":"Zitouna FM","region":"Tunisia","kind":"icecast","url":"https://radio.radiotunisienne.tn/radiozaitouna","reciter":null,"hasVideo":false},
   {"id":"ly_zuwara_quran","name":"Zuwara Quran 103.7","region":"Libya","kind":"icecast","url":"https://stream.zeno.fm/fqzfedwpsg0uv","reciter":null,"hasVideo":false},
@@ -27,12 +27,10 @@
   {"id":"ps_quran_nablus","name":"Holy Quran Radio Nablus","region":"Palestine","kind":"icecast","url":"http://www.quran-radio.org:8002/stream","reciter":null,"hasVideo":false},
   {"id":"ps_sawt_elghad","name":"Sawt El Ghad — Quran","region":"Palestine","kind":"icecast","url":"https://sawtelghad.org:8888/stream","reciter":null,"hasVideo":false},
   {"id":"lb_quran_933","name":"Quran Radio 93.3","region":"Lebanon","kind":"icecast","url":"https://audio.osina.cloud:7987/stream","reciter":null,"hasVideo":false},
-  {"id":"id_sayang_quran","name":"Radio Sayang Quran","region":"Indonesia","kind":"icecast","url":"https://radio.sayangquran.com/listen/radiosq/radio.mp3","reciter":null,"hasVideo":false},
   {"id":"id_rodja","name":"Radio Rodja","region":"Indonesia","kind":"icecast","url":"https://radioislamindonesia.com/rodja.mp3","reciter":null,"hasVideo":false},
   {"id":"id_tarbiyah","name":"Radio Tarbiyah Sunnah","region":"Indonesia","kind":"icecast","url":"https://radioislamindonesia.com/tarbiyah.mp3","reciter":null,"hasVideo":false},
   {"id":"id_hidayah","name":"Radio Hidayah 103.4","region":"Indonesia","kind":"icecast","url":"https://radioislamindonesia.com/radiohidayah.mp3","reciter":null,"hasVideo":false},
-  {"id":"id_islam_belitung","name":"Radio Islam Belitung","region":"Indonesia","kind":"icecast","url":"https://az4.radioislam.my.id:8200/radio.mp3","reciter":null,"hasVideo":false},
   {"id":"id_alfaruq","name":"Radio Al-Faruq","region":"Indonesia","kind":"icecast","url":"http://alfaruq.radioislam.my.id:12000/;","reciter":null,"hasVideo":false},
   {"id":"my_salam_fm","name":"Salam FM — Holy Quran","region":"Malaysia","kind":"icecast","url":"https://stream.zeno.fm/znuyzw9avuhvv","reciter":null,"hasVideo":false},
-  {"id":"my_ikim_fm","name":"IKIM FM","region":"Malaysia","kind":"hls","url":"https://ais-sa8.cdnstream1.com/5035/playlist.m3u8","reciter":null,"hasVideo":false}
+  {"id":"my_ikim_fm","name":"IKIM FM","region":"Malaysia","kind":"hls","url":"https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8","reciter":null,"hasVideo":false}
 ]
