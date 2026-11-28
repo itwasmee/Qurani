@@ -56,6 +56,18 @@ let testSurah = Surah(number: 67, nameAr: "الْمُلْك", translit: "Al-Mulk
     #expect(engine.status == .playing)
 }
 
+/// Real AVPlayer sends a late not-playing tick while buffering, right after an item fails, and
+/// after `stop()`. Only a playing item may become `.paused`; the tick must not hide the failure bar.
+@MainActor @Test func notPlayingTickOnlyPausesAPlayingItem() {
+    let p = FakePlayer(); p.autoConfirm = false
+    let engine = PlaybackEngine(player: p)
+    engine.play(.onDemand(reciterID: 1, reciterName: "R", moshafID: 1, surah: testSurah,
+                          url: URL(string: "https://e.com/067.mp3")!))
+    p.onStatus?(false); #expect(engine.status == .loading)
+    p.onFailure?("boom"); p.onStatus?(false); #expect(engine.status == .failed("boom"))
+    engine.stop(); p.onStatus?(false); #expect(engine.status == .idle)
+}
+
 @MainActor @Test func stopResetsStatusNowPlayingAndStation() {
     let p = FakePlayer(); let engine = PlaybackEngine(player: p)
     engine.playStation(Station(id: "x", name: "n", region: "r", kind: .icecast,

@@ -48,10 +48,10 @@ import Foundation
                 // budget is fresh again.
                 self.reconnectAttempts = 0
                 self.status = .playing
-            } else if self.status != .reconnecting {
-                // A not-playing tick that lands mid-reconnect is the stream still catching up, not a
-                // user pause — keep showing "Reconnecting…". Genuine pauses set `.paused` explicitly
-                // (see `toggle`/`stop`).
+            } else if self.status == .playing {
+                // Only a playing item becomes paused. AVPlayer also sends late not-playing ticks while
+                // buffering (`.loading`/`.reconnecting`), right after an item fails, and after `stop()`;
+                // those must not replace `.loading`, hide the failure bar, or un-stop the engine.
                 self.status = .paused
             }
         }
